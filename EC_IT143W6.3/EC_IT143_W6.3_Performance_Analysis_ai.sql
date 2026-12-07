@@ -1,5 +1,5 @@
 /* ============================================================
-   File:    EC_IT143_W6.3_Performance_Analysis_xx.sql
+   File:    EC_IT143_W6.3_Performance_Analysis_ai.sql
    Course:  IT143 | Assignment 6.3 Performance Analysis
    Purpose: Use execution plans and missing index recommendations
             to improve two queries in AdventureWorks2022.
@@ -8,14 +8,6 @@
 
 USE AdventureWorks2022;
 GO
-
-/* ------------------------------------------------------------
-   RESET: remove the indexes so the script can be re-run
-   ------------------------------------------------------------ */
-DROP INDEX IF EXISTS IX_Address_City ON Person.Address;
-DROP INDEX IF EXISTS IX_SalesOrderDetail_CarrierTrackingNumber ON Sales.SalesOrderDetail;
-GO
-
 
 /* ============================================================
    QUERY 1: Person.Address (unindexed character field: City)
